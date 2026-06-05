@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest identifier="eXe-MANIFEST-mq148068ilchf"
+  xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
+  xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
+  xmlns:imsmd="http://www.imsglobal.org/xsd/imsmd_v1p2">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <adlcp:location>imslrm.xml</adlcp:location>
+  </metadata>
+  <organizations default="eXe-mq148068ilchf">
+    <organization identifier="eXe-mq148068ilchf" structure="hierarchical">
+      <title>Sistema Solar</title>
+      <item identifier="ITEM-page-mq145j3k-cq9zi6to6" identifierref="RES-page-mq145j3k-cq9zi6to6" isvisible="true">
+        <title>Portada</title>
+        <item identifier="ITEM-page-mq145j3m-bpydqp1mk" identifierref="RES-page-mq145j3m-bpydqp1mk" isvisible="true">
+          <title>Contenidos. 📖</title>
+          <item identifier="ITEM-page-mq145j3n-sdraqvbgq" identifierref="RES-page-mq145j3n-sdraqvbgq" isvisible="true">
+            <title>INTRODUCCIÓN</title>
+          </item>
+          <item identifier="ITEM-page-mq145j3p-5n8986yj9" identifierref="RES-page-mq145j3p-5n8986yj9" isvisible="true">
+            <title>¿Qué es un eclipse?</title>
+          </item>
+          <item identifier="ITEM-page-mq145j3p-waufvd8r2" identifierref="RES-page-mq145j3p-waufvd8r2" isvisible="true">
+            <title>Eclipse Solar</title>
+          </item>
+          <item identifier="ITEM-page-mq145j3q-jtees9368" identifierref="RES-page-mq145j3q-jtees9368" isvisible="true">
+            <title>Eclipse Lunar</title>
+          </item>
+          <item identifier="ITEM-page-mq145j3q-c1ztbkd3f" identifierref="RES-page-mq145j3q-c1ztbkd3f" isvisible="true">
+            <title>Importancia y curiosidades de los eclipses</title>
+          </item>
+        </item>
+        <item identifier="ITEM-page-mq145j3r-n9kzanwie" identifierref="RES-page-mq145j3r-n9kzanwie" isvisible="true">
+          <title>Actividades</title>
+          <item identifier="ITEM-page-mq145j3r-8ijc2csvc" identifierref="RES-page-mq145j3r-8ijc2csvc" isvisible="true">
+            <title>Actividad I</title>
+          </item>
+          <item identifier="ITEM-page-mq145j3s-ipvi1b30x" identifierref="RES-page-mq145j3s-ipvi1b30x" isvisible="true">
+            <title>Actividad II</title>
+          </item>
+          <item identifier="ITEM-page-mq145j3s-q2pe8sr6j" identifierref="RES-page-mq145j3s-q2pe8sr6j" isvisible="true">
+            <title>Actividad III</title>
+          </item>
+          <item identifier="ITEM-page-mq145j3s-fqqyobsjq" identifierref="RES-page-mq145j3s-fqqyobsjq" isvisible="true">
+            <title>Actividad IV</title>
+          </item>
+        </item>
+      </item>
+      <item identifier="ITEM-page-mq145j3t-zanpwtkoq" identifierref="RES-page-mq145j3t-zanpwtkoq" isvisible="true">
+        <title>Misión Final. 🚀</title>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="RES-page-mq145j3k-cq9zi6to6" type="webcontent" adlcp:scormtype="sco" href="index.html">
+      <file href="index.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mq145j3m-bpydqp1mk" type="webcontent" adlcp:scormtype="sco" href="html/contenidos-.html">
+      <file href="html/contenidos-.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mq145j3n-sdraqvbgq" type="webcontent" adlcp:scormtype="sco" href="html/introduccion.html">
+      <file href="html/introduccion.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mq145j3p-5n8986yj9" type="webcontent" adlcp:scormtype="sco" href="html/que-es-un-eclipse.html">
+      <file href="html/que-es-un-eclipse.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mq145j3p-waufvd8r2" type="webcontent" adlcp:scormtype="sco" href="html/eclipse-solar.html">
+      <file href="html/eclipse-solar.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mq145j3q-jtees9368" type="webcontent" adlcp:scormtype="sco" href="html/eclipse-lunar.html">
+      <file href="html/eclipse-lunar.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mq145j3q-c1ztbkd3f" type="webcontent" adlcp:scormtype="sco" href="html/importancia-y-curiosidades-de-los-eclipses.html">
+      <file href="html/importancia-y-curiosidades-de-los-eclipses.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mq145j3r-n9kzanwie" type="webcontent" adlcp:scormtype="sco" href="html/actividades.html">
+      <file href="html/actividades.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mq145j3r-8ijc2csvc" type="webcontent" adlcp:scormtype="sco" href="html/actividad-i.html">
+      <file href="html/actividad-i.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mq145j3s-ipvi1b30x" type="webcontent" adlcp:scormtype="sco" href="html/actividad-ii.html">
+      <file href="html/actividad-ii.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mq145j3s-q2pe8sr6j" type="webcontent" adlcp:scormtype="sco" href="html/actividad-iii.html">
+      <file href="html/actividad-iii.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mq145j3s-fqqyobsjq" type="webcontent" adlcp:scormtype="sco" href="html/actividad-iv.html">
+      <file href="html/actividad-iv.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mq145j3t-zanpwtkoq" type="webcontent" adlcp:scormtype="sco" href="html/mision-final-.html">
+      <file href="html/mision-final-.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="COMMON_FILES" type="webcontent" adlcp:scormtype="asset">
+      <file href="content.dtd"/>
+      <file href="content.xml"/>
+      <file href="content/css/base.css"/>
+      <file href="content/img/exe_powered_logo.png"/>
+      <file href="content/resources/47288cad-e2cc-0eb0-496e-324303649aa1.jpeg"/>
+      <file href="content/resources/4D9z-_CE8BDJIfq0eodu7HYYWhoqUOzUdX2HJb7npgNGSx7Ze2nEZL5FOvaPKg3vKc2JIOa4J7Pcxa0R2f0cmr7m-gqM0hBj8vUop5l_4Ddz21UjQNaikbfNoyMHCOXUwfYSFHf4TVctZ6N860t8wwxT2UmUmQ0u7xzxh5WOte8s0T79hEtHKRn4EdLo21DH.jpg"/>
+      <file href="content/resources/5008bc41-f156-1f0a-6a7a-e223466e3324.png"/>
+      <file href="content/resources/5d1e5792-c18f-8fcd-61a7-de46c279e17e.jpg"/>
+      <file href="content/resources/76b17aee-4f59-5d33-5e25-d9773278a72c.jpg"/>
+      <file href="content/resources/785e2a90-5b40-1d89-0cc4-34c0432caf1d.jpg"/>
+      <file href="content/resources/9088cf0b-68e5-60fa-ee56-16ff3505240e.png"/>
+      <file href="content/resources/Imagen el sistema solar.png"/>
+      <file href="content/resources/Perfeccionan-el-metodo-matematico-de-simulacion-del-sistema-solar.jpg"/>
+      <file href="content/resources/Stelll.jpeg"/>
+      <file href="content/resources/WhatsApp Image 2026-06-04 at 9.39.19 PM.jpeg"/>
+      <file href="content/resources/a68c1584-0b25-8c9d-f77b-b4bfee4c583b.jpg"/>
+      <file href="content/resources/ce9ec1f8-6329-57eb-9087-e8a5bcdb6a00.jpeg"/>
+      <file href="content/resources/dfaec1c5-d990-1f08-ff7b-2ccc80893439.png"/>
+      <file href="content/resources/image.png"/>
+      <file href="content/resources/j9RU-VNnpRNGko__Xo4kDpdG-lExbEranHPe7OQkFjtUowuXOzU3RcQdEDFXoK0Xs4xdr57mYFTvvmWFYqk0ZPJtjML0kxKAkMF9xCzUIHe7IcdxCEWZfr_LkS4vlvbt7JMK6vHG9xUjO4ueKKIMYBhJ3MgB5anS2lEPFugba9x4w934ODotN6pieN5CfXMC.jpg"/>
+      <file href="content/resources/maqueta.jpg"/>
+      <file href="content/resources/unl.png"/>
+      <file href="idevices/classify/clasificaHome.png"/>
+      <file href="idevices/classify/clasificaIcon.png"/>
+      <file href="idevices/classify/classify.css"/>
+      <file href="idevices/classify/classify.js"/>
+      <file href="idevices/classify/exequextaudio.svg"/>
+      <file href="idevices/classify/exequextcursor.gif"/>
+      <file href="idevices/classify/exequextfull.svg"/>
+      <file href="idevices/classify/exequexthits.svg"/>
+      <file href="idevices/classify/exequextmin.svg"/>
+      <file href="idevices/classify/exequextnumber.svg"/>
+      <file href="idevices/classify/exequextplayaudio.svg"/>
+      <file href="idevices/classify/exequextreload.svg"/>
+      <file href="idevices/classify/exequextreply.svg"/>
+      <file href="idevices/classify/exequextrerrors.svg"/>
+      <file href="idevices/classify/exequextscore.svg"/>
+      <file href="idevices/classify/exequextsq.svg"/>
+      <file href="idevices/classify/exequexttime.svg"/>
+      <file href="idevices/classify/exezoomf.png"/>
+      <file href="idevices/classify/exezoomn.png"/>
+      <file href="idevices/classify/quextCursor.gif"/>
+      <file href="idevices/classify/quextImageVideo.png"/>
+      <file href="idevices/complete/cmptbackground.png"/>
+      <file href="idevices/complete/completaIcon.png"/>
+      <file href="idevices/complete/complete.css"/>
+      <file href="idevices/complete/complete.js"/>
+      <file href="idevices/complete/exequextaudio.svg"/>
+      <file href="idevices/complete/exequextcursor.gif"/>
+      <file href="idevices/complete/exequextfull.svg"/>
+      <file href="idevices/complete/exequexthits.svg"/>
+      <file href="idevices/complete/exequextlive.png"/>
+      <file href="idevices/complete/exequextmin.svg"/>
+      <file href="idevices/complete/exequextnumber.svg"/>
+      <file href="idevices/complete/exequextreply.svg"/>
+      <file href="idevices/complete/exequextrerrors.svg"/>
+      <file href="idevices/complete/exequextscore.svg"/>
+      <file href="idevices/complete/exequextsq.svg"/>
+      <file href="idevices/complete/exequexttime.svg"/>
+      <file href="idevices/guess/adivinaHome.png"/>
+      <file href="idevices/guess/adivinaIcon.png"/>
+      <file href="idevices/guess/exequextaudio.svg"/>
+      <file href="idevices/guess/exequextcursor.gif"/>
+      <file href="idevices/guess/exequextfirstr.png"/>
+      <file href="idevices/guess/exequextfull.svg"/>
+      <file href="idevices/guess/exequexthits.svg"/>
+      <file href="idevices/guess/exequextlastr.png"/>
+      <file href="idevices/guess/exequextlive.png"/>
+      <file href="idevices/guess/exequextlost.png"/>
+      <file href="idevices/guess/exequextmin.svg"/>
+      <file href="idevices/guess/exequextmoveon.svg"/>
+      <file href="idevices/guess/exequextnextr.png"/>
+      <file href="idevices/guess/exequextnumber.svg"/>
+      <file href="idevices/guess/exequextone.svg"/>
+      <file href="idevices/guess/exequextpause.png"/>
+      <file href="idevices/guess/exequextplayvideo.png"/>
+      <file href="idevices/guess/exequextpreviousr.png"/>
+      <file href="idevices/guess/exequextreload.svg"/>
+      <file href="idevices/guess/exequextreply.svg"/>
+      <file href="idevices/guess/exequextrerrors.svg"/>
+      <file href="idevices/guess/exequextroscomin.svg"/>
+      <file href="idevices/guess/exequextscore.svg"/>
+      <file href="idevices/guess/exequextsq.svg"/>
+      <file href="idevices/guess/exequexttime.svg"/>
+      <file href="idevices/guess/exequexttwo.svg"/>
+      <file href="idevices/guess/exequextvideo.png"/>
+      <file href="idevices/guess/exequextwon.png"/>
+      <file href="idevices/guess/guess.css"/>
+      <file href="idevices/guess/guess.js"/>
+      <file href="idevices/quick-questions-multiple-choice/exequextaudio.svg"/>
+      <file href="idevices/quick-questions-multiple-choice/exequextcursor.gif"/>
+      <file href="idevices/quick-questions-multiple-choice/exequextfirstr.png"/>
+      <file href="idevices/quick-questions-multiple-choice/exequextfull.svg"/>
+      <file href="idevices/quick-questions-multiple-choice/exequexthits.svg"/>
+      <file href="idevices/quick-questions-multiple-choice/exequextlastr.png"/>
+      <file href="idevices/quick-questions-multiple-choice/exequextlive.png"/>
+      <file href="idevices/quick-questions-multiple-choice/exequextlost.png"/>
+      <file href="idevices/quick-questions-multiple-choice/exequextmin.svg"/>
+      <file href="idevices/quick-questions-multiple-choice/exequextmoveon.svg"/>
+      <file href="idevices/quick-questions-multiple-choice/exequextnextr.png"/>
+      <file href="idevices/quick-questions-multiple-choice/exequextnumber.svg"/>
+      <file href="idevices/quick-questions-multiple-choice/exequextpause.png"/>
+      <file href="idevices/quick-questions-multiple-choice/exequextplayvideo.png"/>
+      <file href="idevices/quick-questions-multiple-choice/exequextpreviousr.png"/>
+      <file href="idevices/quick-questions-multiple-choice/exequextreload.svg"/>
+      <file href="idevices/quick-questions-multiple-choice/exequextreply.svg"/>
+      <file href="idevices/quick-questions-multiple-choice/exequextrerrors.svg"/>
+      <file href="idevices/quick-questions-multiple-choice/exequextscore.svg"/>
+      <file href="idevices/quick-questions-multiple-choice/exequextsq.svg"/>
+      <file href="idevices/quick-questions-multiple-choice/exequexttime.svg"/>
+      <file href="idevices/quick-questions-multiple-choice/exequextvideo.png"/>
+      <file href="idevices/quick-questions-multiple-choice/exequextwon.png"/>
+      <file href="idevices/quick-questions-multiple-choice/quick-questions-multiple-choice.css"/>
+      <file href="idevices/quick-questions-multiple-choice/quick-questions-multiple-choice.js"/>
+      <file href="idevices/quick-questions-multiple-choice/seleccionaHome.png"/>
+      <file href="idevices/quick-questions-multiple-choice/seleccionaIcon.png"/>
+      <file href="idevices/scrambled-list/exequextfull.svg"/>
+      <file href="idevices/scrambled-list/exequexthits.svg"/>
+      <file href="idevices/scrambled-list/exequextmin.svg"/>
+      <file href="idevices/scrambled-list/exequextnumber.svg"/>
+      <file href="idevices/scrambled-list/exequextreload.svg"/>
+      <file href="idevices/scrambled-list/exequextrerrors.svg"/>
+      <file href="idevices/scrambled-list/exequextscore.svg"/>
+      <file href="idevices/scrambled-list/exequextsq.svg"/>
+      <file href="idevices/scrambled-list/exequexttime.svg"/>
+      <file href="idevices/scrambled-list/scrambled-list.css"/>
+      <file href="idevices/scrambled-list/scrambled-list.html"/>
+      <file href="idevices/scrambled-list/scrambled-list.js"/>
+      <file href="idevices/scrambled-list/scrambled-list.png"/>
+      <file href="idevices/text/exequextsq.svg"/>
+      <file href="idevices/text/text.css"/>
+      <file href="idevices/text/text.html"/>
+      <file href="idevices/text/text.js"/>
+      <file href="imslrm.xml"/>
+      <file href="libs/SCOFunctions.js"/>
+      <file href="libs/SCORM_API_wrapper.js"/>
+      <file href="libs/bootstrap/bootstrap.bundle.min.js"/>
+      <file href="libs/bootstrap/bootstrap.bundle.min.js.map"/>
+      <file href="libs/bootstrap/bootstrap.min.css"/>
+      <file href="libs/bootstrap/bootstrap.min.css.map"/>
+      <file href="libs/common.js"/>
+      <file href="libs/common_i18n.js"/>
+      <file href="libs/exe_export.js"/>
+      <file href="libs/favicon.ico"/>
+      <file href="libs/jquery-ui/jquery-ui.min.js"/>
+      <file href="libs/jquery/jquery.min.js"/>
+      <file href="theme/config.xml"/>
+      <file href="theme/fonts/Fredoka-Bold.woff"/>
+      <file href="theme/fonts/Fredoka-Regular.woff"/>
+      <file href="theme/fonts/Fredoka-SemiBold.woff"/>
+      <file href="theme/icons/activity.svg"/>
+      <file href="theme/icons/agreement.svg"/>
+      <file href="theme/icons/alert.svg"/>
+      <file href="theme/icons/arts.svg"/>
+      <file href="theme/icons/ask.svg"/>
+      <file href="theme/icons/book.svg"/>
+      <file href="theme/icons/calculate.svg"/>
+      <file href="theme/icons/case.svg"/>
+      <file href="theme/icons/chrono.svg"/>
+      <file href="theme/icons/collaborative.svg"/>
+      <file href="theme/icons/competencies.svg"/>
+      <file href="theme/icons/diary.svg"/>
+      <file href="theme/icons/diary_alt.svg"/>
+      <file href="theme/icons/discuss.svg"/>
+      <file href="theme/icons/download.svg"/>
+      <file href="theme/icons/draw.svg"/>
+      <file href="theme/icons/english.svg"/>
+      <file href="theme/icons/experiment.svg"/>
+      <file href="theme/icons/explore.svg"/>
+      <file href="theme/icons/file.svg"/>
+      <file href="theme/icons/gallery.svg"/>
+      <file href="theme/icons/geography.svg"/>
+      <file href="theme/icons/guide.svg"/>
+      <file href="theme/icons/history.svg"/>
+      <file href="theme/icons/info.svg"/>
+      <file href="theme/icons/interactive.svg"/>
+      <file href="theme/icons/letters.svg"/>
+      <file href="theme/icons/listen.svg"/>
+      <file href="theme/icons/math.svg"/>
+      <file href="theme/icons/music.svg"/>
+      <file href="theme/icons/nature.svg"/>
+      <file href="theme/icons/objectives.svg"/>
+      <file href="theme/icons/observe.svg"/>
+      <file href="theme/icons/passport.svg"/>
+      <file href="theme/icons/perform.svg"/>
+      <file href="theme/icons/piece.svg"/>
+      <file href="theme/icons/pieces.svg"/>
+      <file href="theme/icons/play.svg"/>
+      <file href="theme/icons/present.svg"/>
+      <file href="theme/icons/reflection.svg"/>
+      <file href="theme/icons/roadmap.svg"/>
+      <file href="theme/icons/share.svg"/>
+      <file href="theme/icons/sport.svg"/>
+      <file href="theme/icons/start.svg"/>
+      <file href="theme/icons/stop.svg"/>
+      <file href="theme/icons/suitcase.svg"/>
+      <file href="theme/icons/technology.svg"/>
+      <file href="theme/icons/think.svg"/>
+      <file href="theme/icons/think_alt.svg"/>
+      <file href="theme/icons/video.svg"/>
+      <file href="theme/img/arrow.svg"/>
+      <file href="theme/img/arrow_down.svg"/>
+      <file href="theme/img/arrow_down_menu.svg"/>
+      <file href="theme/img/back_arrow.svg"/>
+      <file href="theme/img/background.png"/>
+      <file href="theme/img/book_color.svg"/>
+      <file href="theme/img/book_white.svg"/>
+      <file href="theme/img/forward_arrow.svg"/>
+      <file href="theme/img/licenses.gif"/>
+      <file href="theme/img/logo.png"/>
+      <file href="theme/img/logo_responsive.png"/>
+      <file href="theme/img/menu_closed.svg"/>
+      <file href="theme/img/menu_open.svg"/>
+      <file href="theme/img/menu_open_color.svg"/>
+      <file href="theme/img/search.svg"/>
+      <file href="theme/img/switch.svg"/>
+      <file href="theme/img/switch_white.svg"/>
+      <file href="theme/img/teacher_hat.svg"/>
+      <file href="theme/screenshot.png"/>
+      <file href="theme/style.css"/>
+      <file href="theme/style.js"/>
+    </resource>
+  </resources>
+</manifest>
